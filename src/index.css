@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@theme {
+  --color-butter: #FBE89A; --color-wine: #5A0A1C; --color-sky: #A9D5FA;
+  --font-display: "Rum Raisin", cursive; --font-body: "Nunito", sans-serif;
+}
+body { @apply bg-white text-wine font-body; }
+button:focus-visible, input:focus-visible { outline: 3px solid var(--color-wine); outline-offset: 2px; }
+.paper { background-color: var(--color-butter); background-image: radial-gradient(#5a0a1c14 1px, transparent 1px); background-size: 14px 14px; }
